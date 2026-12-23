@@ -24,6 +24,7 @@ export const fr: Dict = {
     seeProjects: 'Voir mes projets',
     reach: 'Contact',
   },
+  cv: { download: 'Télécharger mon CV' },
   about: {
     title: 'Curieux de tout, attentif aux détails.',
     text: "De part mes expériences en startup, association et grande organisation, j'ai acquis des compétences en développement web fullstack, design d'interface et gestion de projet. Je suis passionné par la création d'applications web performantes et esthétiques.",
@@ -103,12 +104,17 @@ export const fr: Dict = {
   },
   projects: {
     title: 'Projets',
-    intro: 'Trois projets, du travail en équipe au site réalisé entièrement seul.',
+    intro: 'Quatre projets, du travail en équipe au site réalisé entièrement seul.',
     mockup: 'Capture à venir',
     shot: "Capture d'écran de",
     code: 'Voir le code',
     site: 'Voir le site',
     items: [
+      {
+        name: 'Arbora',
+        subtitle: 'Application de généalogie',
+        text: "Construisez votre arbre familial, partagez-le avec vos proches et importez vos données au format GEDCOM. L'application s'héberge chez soi, et une démo en ligne permet de l'essayer sans compte.",
+      },
       {
         name: 'Morse',
         subtitle: 'Application de chat',
@@ -168,12 +174,20 @@ export const fr: Dict = {
     pause: 'Mettre la musique en pause',
     volume: 'Volume de la musique',
   },
-  footer: { rights: '© 2026 Sébastien Branly', legal: 'Mentions légales' },
+  footer: { rights: '© 2026 Sébastien Branly', legal: 'Mentions légales', cookies: 'Cookies' },
+  consent: {
+    title: 'Cookies',
+    text: 'Puis-je utiliser des cookies pour mesurer la fréquentation du site ?',
+    accept: 'Accepter',
+    refuse: 'Refuser',
+  },
   legal: {
     title: 'Mentions légales',
     publisher: 'Éditeur du site : Sébastien Branly, particulier.',
     contact: 'Contact :',
     host: 'Hébergeur : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.',
+    analytics:
+      'Statistiques : avec votre accord, Google Analytics (Google Ireland Ltd) dépose des cookies pour mesurer la fréquentation du site. Votre choix est conservé dans votre navigateur et modifiable via le lien « Cookies » en bas de page.',
     close: 'Fermer',
   },
 }

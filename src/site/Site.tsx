@@ -3,6 +3,7 @@ import { useCapabilities } from '../hooks/useCapabilities'
 import { useDeferredStart } from '../hooks/useDeferredStart'
 import { useIdle } from '../hooks/useIdle'
 import type { Theme } from '../hooks/useTheme'
+import { ConsentBanner } from './components/ConsentBanner'
 import { Nav } from './components/Nav'
 import { Splash } from './components/Splash'
 import { MusicPlayer } from './music/MusicPlayer'
@@ -35,6 +36,7 @@ export function Site({ theme, onToggleTheme }: { theme: Theme; onToggleTheme: ()
       )}
       <Nav theme={theme} onToggleTheme={onToggleTheme} />
       <MusicPlayer />
+      <ConsentBanner />
       <SleepOverlay asleep={idle} wakes={wakes} zRef={zRef} />
       <main>
         <Hero sceneReady={sceneReady} />

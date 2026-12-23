@@ -1,8 +1,10 @@
 import { Button } from '@mantine/core'
 import { motion, useReducedMotion } from 'motion/react'
-import { IconArrowRight, IconBriefcase } from '@tabler/icons-react'
+import { IconArrowRight, IconBriefcase, IconDownload } from '@tabler/icons-react'
 import { useI18n } from '../../i18n/context'
 import { useIntroDone } from '../../hooks/useIntroDone'
+import { trackEvent } from '../../analytics'
+import { CV_URL } from '../../content/profile'
 
 const rise = (reduce: boolean | null, delay: number, ready: boolean) =>
   reduce
@@ -67,6 +69,16 @@ export function Hero({ sceneReady }: { sceneReady: boolean }) {
           </Button>
           <Button component="a" href="#contact" className="btn btn--glass">
             {t.hero.reach}
+          </Button>
+          <Button
+            component="a"
+            href={CV_URL}
+            download
+            onClick={() => trackEvent('cv_download')}
+            className="btn btn--glass"
+            leftSection={<IconDownload size={20} stroke={1.75} aria-hidden="true" />}
+          >
+            {t.cv.download}
           </Button>
         </motion.div>
       </div>

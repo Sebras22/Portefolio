@@ -24,6 +24,7 @@ export const en: Dict = {
     seeProjects: 'View my projects',
     reach: 'Contact',
   },
+  cv: { download: 'Download my CV (French)' },
   about: {
     title: 'Curious about everything, careful with details.',
     text: 'Two years as a work-study developer at Sacem taught me to deliver in a demanding environment. Outside of work, I build my own projects from scratch, from design to deployment.',
@@ -98,12 +99,17 @@ export const en: Dict = {
   },
   projects: {
     title: 'Projects',
-    intro: 'Three projects, from teamwork to a site built entirely on my own.',
+    intro: 'Four projects, from teamwork to a site built entirely on my own.',
     mockup: 'Screenshot coming soon',
     shot: 'Screenshot of',
     code: 'View the code',
     site: 'Visit the site',
     items: [
+      {
+        name: 'Arbora',
+        subtitle: 'Genealogy app',
+        text: 'Build your family tree, share it with relatives and import your data as GEDCOM files. The app is self-hosted, and an online demo lets you try it without an account.',
+      },
       {
         name: 'Morse',
         subtitle: 'Chat application',
@@ -163,12 +169,20 @@ export const en: Dict = {
     pause: 'Pause the music',
     volume: 'Music volume',
   },
-  footer: { rights: '© 2026 Sébastien Branly', legal: 'Legal notice' },
+  footer: { rights: '© 2026 Sébastien Branly', legal: 'Legal notice', cookies: 'Cookies' },
+  consent: {
+    title: 'Cookies',
+    text: 'May I use cookies to measure site traffic?',
+    accept: 'Accept',
+    refuse: 'Decline',
+  },
   legal: {
     title: 'Legal notice',
     publisher: 'Site publisher: Sébastien Branly, private individual.',
     contact: 'Contact:',
     host: 'Host: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.',
+    analytics:
+      'Analytics: with your consent, Google Analytics (Google Ireland Ltd) sets cookies to measure site traffic. Your choice is kept in your browser and can be changed with the "Cookies" link at the bottom of the page.',
     close: 'Close',
   },
 }

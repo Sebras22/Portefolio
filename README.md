@@ -167,3 +167,21 @@ sous leurs propres licences.
 - Polices [Fredoka](https://fonts.google.com/specimen/Fredoka) et
   [DM Sans](https://fonts.google.com/specimen/DM+Sans) (licence SIL Open Font License), installées
   avec [Fontsource](https://fontsource.org)
+
+## Statistiques de visite
+
+Le site utilise Google Analytics 4, chargé **uniquement après le consentement** du visiteur (bandeau
+`src/site/components/ConsentBanner.tsx`, lien « Cookies » dans le pied de page pour changer d'avis).
+Sans identifiant, ni le script ni le bandeau ne sont activés.
+
+1. Dans Google Analytics, créez une propriété et un flux de données Web, puis copiez l'identifiant de
+   mesure (`G-XXXXXXXXXX`).
+2. Créez un fichier `.env.production.local` (ignoré par git) à la racine :
+   ```
+   VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+   ```
+   Sur un hébergeur (Vercel, Netlify…), définissez plutôt cette variable dans ses réglages.
+3. Relancez `npm run build` et déployez.
+
+La logique (chargement, mémorisation du choix dans `localStorage`, suppression des cookies `_ga` au
+refus) est dans `src/analytics.ts`.

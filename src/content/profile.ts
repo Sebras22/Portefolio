@@ -3,7 +3,7 @@ export const GITHUB_URL = 'https://github.com/Sebras22'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/sebastien-branly-dev/'
 
 export interface ProjectMeta {
-  id: 'morse' | 'arkadia' | 'todo'
+  id: 'arbora' | 'morse' | 'arkadia' | 'todo'
   stack: string[]
   codeUrl?: string
   siteUrl?: string
@@ -11,6 +11,13 @@ export interface ProjectMeta {
 }
 
 export const projectsMeta: ProjectMeta[] = [
+  {
+    id: 'arbora',
+    stack: ['React', 'TypeScript', 'SpringBoot', 'MySQL', 'Docker'],
+    siteUrl: 'https://arbora.sebastienbranly.fr/',
+    codeUrl: 'https://github.com/Sebras22/Serveur',
+    image: { src: '/projects/arbora.webp', width: 1440, height: 900 },
+  },
   {
     id: 'morse',
     stack: ['React', 'TypeScript', 'GraphQL'],
@@ -29,6 +36,8 @@ export const projectsMeta: ProjectMeta[] = [
     image: { src: '/projects/todolist.webp', width: 1441, height: 900 },
   },
 ]
+
+export const CV_URL = '/cv/CV_Sebastien_Branly.pdf'
 
 export const skillTags = {
   design: ['Figma', 'UI / UX', 'Wireframes'],

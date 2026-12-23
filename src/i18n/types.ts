@@ -31,6 +31,7 @@ export interface Dict {
     langSwitch: string
   }
   hero: { status: string; role: string; seeProjects: string; reach: string }
+  cv: { download: string }
   about: {
     title: string
     text: string
@@ -60,6 +61,7 @@ export interface Dict {
   contact: { title: string; text: string; copy: string; copied: string; github: string; linkedin: string }
   easter: { wake: string }
   music: { label: string; play: string; pause: string; volume: string }
-  footer: { rights: string; legal: string }
-  legal: { title: string; publisher: string; contact: string; host: string; close: string }
+  footer: { rights: string; legal: string; cookies: string }
+  legal: { title: string; publisher: string; contact: string; host: string; analytics: string; close: string }
+  consent: { title: string; text: string; accept: string; refuse: string }
 }
